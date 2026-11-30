@@ -1,9 +1,9 @@
 -- Auto-generated currency exchange rates
--- Last updated: 2026-11-30T16:12:44.521939540Z
+-- Last updated: 2026-11-30T19:12:44.161459473Z
 
 PeaversCurrencyData = PeaversCurrencyData or {}
 PeaversCurrencyData.CurrencyRates = {
-  lastUpdated = "2026-11-30T16:12:44.521939540Z",
+  lastUpdated = "2026-11-30T19:12:44.161459473Z",
 
   rates = {
     CHF = {
@@ -127,34 +127,34 @@ PeaversCurrencyData.CurrencyRates = {
       NZD = 0.033581743,
     },
     AUD = {
-      CHF = 0.55607951,
-      HKD = 5.20854684,
-      TWD = 21.95825206,
-      EUR = 0.6076078,
-      CAD = 0.94878639,
-      USD = 0.66520857,
-      CNY = 4.42754092,
-      EGP = 36.46120541,
+      CHF = 0.55650713,
+      HKD = 5.19309573,
+      TWD = 21.85196967,
+      EUR = 0.60747098,
+      CAD = 0.9458063,
+      USD = 0.66314006,
+      CNY = 4.41287364,
+      EGP = 36.23714123,
       AUD = 1,
-      KRW = 887.72560879,
-      JPY = 106.13761766,
-      GBP = 0.50773911,
-      NZD = 1.21704981,
+      KRW = 881.45290629,
+      JPY = 105.88457428,
+      GBP = 0.50705511,
+      NZD = 1.21690635,
     },
     KRW = {
-      CHF = 0.00062640923,
-      HKD = 0.0058672937,
-      TWD = 0.024735405,
-      EUR = 0.00068445451,
-      CAD = 0.0010687834,
-      USD = 0.0007493403,
-      CNY = 0.0049875106,
-      EGP = 0.041072607,
-      AUD = 0.0011264742,
+      CHF = 0.00063135208,
+      HKD = 0.0058915181,
+      TWD = 0.024790853,
+      EUR = 0.00068917009,
+      CAD = 0.0010730083,
+      USD = 0.00075232614,
+      CNY = 0.0050063635,
+      EGP = 0.041110695,
+      AUD = 0.0011344906,
       KRW = 1,
-      JPY = 0.11956129,
-      GBP = 0.00057195501,
-      NZD = 0.0013709752,
+      JPY = 0.12012505,
+      GBP = 0.00057524923,
+      NZD = 0.0013805688,
     },
     JPY = {
       CHF = 0.0052392311,
@@ -204,7 +204,6 @@ PeaversCurrencyData.CurrencyRates = {
   },
 
   symbols = {
-    EUR = "€",
     CAD = "C$",
     AUD = "A$",
     USD = "$",
@@ -217,5 +216,6 @@ PeaversCurrencyData.CurrencyRates = {
     JPY = "¥",
     NZD = "NZ$",
     CNY = "¥",
+    EUR = "€",
   }
 }

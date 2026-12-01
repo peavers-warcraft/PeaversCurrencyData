@@ -1,9 +1,9 @@
 -- Auto-generated currency exchange rates
--- Last updated: 2026-12-01T19:12:45.163041250Z
+-- Last updated: 2026-12-01T22:12:44.682042103Z
 
 PeaversCurrencyData = PeaversCurrencyData or {}
 PeaversCurrencyData.CurrencyRates = {
-  lastUpdated = "2026-12-01T19:12:45.163041250Z",
+  lastUpdated = "2026-12-01T22:12:44.682042103Z",
 
   rates = {
     CHF = {
@@ -204,8 +204,6 @@ PeaversCurrencyData.CurrencyRates = {
   },
 
   symbols = {
-    KRW = "₩",
-    HKD = "HK$",
     USD = "$",
     AUD = "A$",
     CAD = "C$",
@@ -217,5 +215,7 @@ PeaversCurrencyData.CurrencyRates = {
     GBP = "£",
     EGP = "E£",
     TWD = "NT$",
+    KRW = "₩",
+    HKD = "HK$",
   }
 }

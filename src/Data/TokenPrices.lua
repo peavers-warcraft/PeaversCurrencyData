@@ -1,36 +1,36 @@
 -- Auto-generated token price data
--- Last updated: 2026-12-13T01:12:47.742923250Z
+-- Last updated: 2026-12-13T04:12:47.518468978Z
 
 PeaversCurrencyData = PeaversCurrencyData or {}
 
 -- WoW Token prices across regions
 PeaversCurrencyData.TokenPrices = {
-  lastUpdated = "2026-12-13T01:12:47.742923250Z",
+  lastUpdated = "2026-12-13T04:12:47.518468978Z",
 
   regions = {
     EU = {
-      goldPrice = 503143,  -- Gold cost of a token
+      goldPrice = 525593,  -- Gold cost of a token
       realPrice = 20,      -- EUR cost of a token
       currency = "EUR",
-      goldValue = 0.0000397501, -- EUR value of 1 gold
+      goldValue = 0.0000380523, -- EUR value of 1 gold
     },
     TW = {
-      goldPrice = 634253,  -- Gold cost of a token
+      goldPrice = 642341,  -- Gold cost of a token
       realPrice = 500,      -- TWD cost of a token
       currency = "TWD",
-      goldValue = 0.0007883289, -- TWD value of 1 gold
+      goldValue = 0.0007784027, -- TWD value of 1 gold
     },
     KR = {
-      goldPrice = 344351,  -- Gold cost of a token
+      goldPrice = 359621,  -- Gold cost of a token
       realPrice = 22000,      -- KRW cost of a token
       currency = "KRW",
-      goldValue = 0.0638883000, -- KRW value of 1 gold
+      goldValue = 0.0611755153, -- KRW value of 1 gold
     },
     US = {
-      goldPrice = 315573,  -- Gold cost of a token
+      goldPrice = 332139,  -- Gold cost of a token
       realPrice = 20,      -- USD cost of a token
       currency = "USD",
-      goldValue = 0.0000633768, -- USD value of 1 gold
+      goldValue = 0.0000602158, -- USD value of 1 gold
     },
   }
 }

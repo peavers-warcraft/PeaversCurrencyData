@@ -1,9 +1,9 @@
 -- Auto-generated currency exchange rates
--- Last updated: 2026-12-14T19:12:44.744569410Z
+-- Last updated: 2026-12-14T22:12:44.993915024Z
 
 PeaversCurrencyData = PeaversCurrencyData or {}
 PeaversCurrencyData.CurrencyRates = {
-  lastUpdated = "2026-12-14T19:12:44.744569410Z",
+  lastUpdated = "2026-12-14T22:12:44.993915024Z",
 
   rates = {
     CHF = {
@@ -67,19 +67,19 @@ PeaversCurrencyData.CurrencyRates = {
       NZD = 2.00296534,
     },
     USD = {
-      CHF = 0.86165328,
-      HKD = 7.8299963,
-      TWD = 33.06065693,
-      EUR = 0.92710521,
-      CAD = 1.43748272,
+      CHF = 0.86519655,
+      HKD = 7.83313342,
+      TWD = 33.05343148,
+      EUR = 0.92969038,
+      CAD = 1.44150924,
       USD = 1,
-      CNY = 6.67995144,
-      EGP = 54.01514726,
-      AUD = 1.53424783,
-      KRW = 1325.18572955,
-      JPY = 161.1556471,
-      GBP = 0.77312083,
-      NZD = 1.8569596,
+      CNY = 6.69135889,
+      EGP = 54.31752218,
+      AUD = 1.54182093,
+      KRW = 1325.11503579,
+      JPY = 161.87754763,
+      GBP = 0.77648609,
+      NZD = 1.86347818,
     },
     CAD = {
       CHF = 0.59941818,
@@ -204,18 +204,18 @@ PeaversCurrencyData.CurrencyRates = {
   },
 
   symbols = {
-    USD = "$",
-    HKD = "HK$",
-    KRW = "₩",
-    TWD = "NT$",
-    EGP = "E£",
-    GBP = "£",
-    CHF = "Fr",
     JPY = "¥",
-    NZD = "NZ$",
-    CNY = "¥",
-    EUR = "€",
-    CAD = "C$",
+    CHF = "Fr",
+    GBP = "£",
+    EGP = "E£",
+    TWD = "NT$",
+    KRW = "₩",
+    HKD = "HK$",
+    USD = "$",
     AUD = "A$",
+    CAD = "C$",
+    EUR = "€",
+    CNY = "¥",
+    NZD = "NZ$",
   }
 }

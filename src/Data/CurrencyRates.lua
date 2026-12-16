@@ -1,9 +1,9 @@
 -- Auto-generated currency exchange rates
--- Last updated: 2026-12-15T22:12:45.702227704Z
+-- Last updated: 2026-12-16T01:12:44.328267714Z
 
 PeaversCurrencyData = PeaversCurrencyData or {}
 PeaversCurrencyData.CurrencyRates = {
-  lastUpdated = "2026-12-15T22:12:45.702227704Z",
+  lastUpdated = "2026-12-16T01:12:44.328267714Z",
 
   rates = {
     CHF = {

@@ -1,25 +1,25 @@
 -- Auto-generated currency exchange rates
--- Last updated: 2026-12-18T19:12:44.552539153Z
+-- Last updated: 2026-12-18T22:12:44.266895010Z
 
 PeaversCurrencyData = PeaversCurrencyData or {}
 PeaversCurrencyData.CurrencyRates = {
-  lastUpdated = "2026-12-18T19:12:44.552539153Z",
+  lastUpdated = "2026-12-18T22:12:44.266895010Z",
 
   rates = {
     CHF = {
       CHF = 1,
-      HKD = 8.97484866,
-      TWD = 37.8917722,
-      EUR = 1.07299384,
-      CAD = 1.65734494,
-      USD = 1.14574244,
-      CNY = 7.69495352,
-      EGP = 62.08646958,
-      AUD = 1.78918045,
-      KRW = 1545.75447063,
-      JPY = 185.74326384,
-      GBP = 0.89724921,
-      NZD = 2.15414322,
+      HKD = 9.04061005,
+      TWD = 38.24992631,
+      EUR = 1.07570604,
+      CAD = 1.66443996,
+      USD = 1.15407015,
+      CNY = 7.73913698,
+      EGP = 62.49358987,
+      AUD = 1.78542784,
+      KRW = 1550.81053805,
+      JPY = 185.91609708,
+      GBP = 0.90217744,
+      NZD = 2.15562454,
     },
     HKD = {
       CHF = 0.11142249,
@@ -67,19 +67,19 @@ PeaversCurrencyData.CurrencyRates = {
       NZD = 2.00760074,
     },
     USD = {
-      CHF = 0.87279651,
-      HKD = 7.83321656,
-      TWD = 33.07180643,
-      EUR = 0.93650527,
-      CAD = 1.44652488,
+      CHF = 0.86649845,
+      HKD = 7.83367464,
+      TWD = 33.14350202,
+      EUR = 0.93209762,
+      CAD = 1.44223465,
       USD = 1,
-      CNY = 6.71612855,
-      EGP = 54.18885379,
-      AUD = 1.56159045,
-      KRW = 1349.1291028,
-      JPY = 162.1160719,
-      GBP = 0.78311598,
-      NZD = 1.88012868,
+      CNY = 6.70595023,
+      EGP = 54.15059901,
+      AUD = 1.54707046,
+      KRW = 1343.77493384,
+      JPY = 161.09601072,
+      GBP = 0.78173536,
+      NZD = 1.86784534,
     },
     CAD = {
       CHF = 0.60080269,
@@ -204,6 +204,9 @@ PeaversCurrencyData.CurrencyRates = {
   },
 
   symbols = {
+    EUR = "€",
+    CNY = "¥",
+    NZD = "NZ$",
     JPY = "¥",
     CHF = "Fr",
     GBP = "£",
@@ -214,8 +217,5 @@ PeaversCurrencyData.CurrencyRates = {
     USD = "$",
     AUD = "A$",
     CAD = "C$",
-    EUR = "€",
-    CNY = "¥",
-    NZD = "NZ$",
   }
 }

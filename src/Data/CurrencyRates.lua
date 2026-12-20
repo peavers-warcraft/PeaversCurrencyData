@@ -1,9 +1,9 @@
 -- Auto-generated currency exchange rates
--- Last updated: 2026-12-20T07:12:44.567731192Z
+-- Last updated: 2026-12-20T10:12:45.002159434Z
 
 PeaversCurrencyData = PeaversCurrencyData or {}
 PeaversCurrencyData.CurrencyRates = {
-  lastUpdated = "2026-12-20T07:12:44.567731192Z",
+  lastUpdated = "2026-12-20T10:12:45.002159434Z",
 
   rates = {
     CHF = {
@@ -37,19 +37,19 @@ PeaversCurrencyData.CurrencyRates = {
       NZD = 0.23837624,
     },
     TWD = {
-      CHF = 0.026238801,
-      HKD = 0.23658484,
+      CHF = 0.026256609,
+      HKD = 0.23658228,
       TWD = 1,
-      EUR = 0.028305631,
-      CAD = 0.043565091,
-      USD = 0.030194691,
-      CNY = 0.20247668,
-      EGP = 1.63916192,
-      AUD = 0.046739145,
-      KRW = 40.58395083,
-      JPY = 4.88536272,
-      GBP = 0.023643756,
-      NZD = 0.056396204,
+      EUR = 0.028295137,
+      CAD = 0.043559812,
+      USD = 0.030193669,
+      CNY = 0.20244609,
+      EGP = 1.63510208,
+      AUD = 0.046732479,
+      KRW = 40.63261174,
+      JPY = 4.88426379,
+      GBP = 0.023641332,
+      NZD = 0.056425307,
     },
     EUR = {
       CHF = 0.92698167,
@@ -82,19 +82,19 @@ PeaversCurrencyData.CurrencyRates = {
       NZD = 1.86775233,
     },
     CAD = {
-      CHF = 0.60277139,
-      HKD = 5.43120533,
-      TWD = 22.95694007,
-      EUR = 0.64956977,
+      CHF = 0.60228961,
+      HKD = 5.4306059,
+      TWD = 22.95415856,
+      EUR = 0.64973195,
       CAD = 1,
-      USD = 0.69315424,
-      CNY = 4.64754266,
-      EGP = 37.53694041,
-      AUD = 1.07283472,
-      KRW = 932.80043274,
-      JPY = 112.12775111,
-      GBP = 0.54273263,
-      NZD = 1.29535239,
+      USD = 0.69309372,
+      CNY = 4.64768193,
+      EGP = 37.62558264,
+      AUD = 1.07285774,
+      KRW = 931.57044244,
+      JPY = 112.13939047,
+      GBP = 0.54272251,
+      NZD = 1.29452741,
     },
     CNY = {
       CHF = 0.12958925,
@@ -204,18 +204,18 @@ PeaversCurrencyData.CurrencyRates = {
   },
 
   symbols = {
-    NZD = "NZ$",
-    JPY = "¥",
-    CHF = "Fr",
     GBP = "£",
-    EGP = "E£",
-    TWD = "NT$",
-    KRW = "₩",
-    HKD = "HK$",
-    USD = "$",
-    AUD = "A$",
-    CAD = "C$",
-    EUR = "€",
+    CHF = "Fr",
+    JPY = "¥",
+    NZD = "NZ$",
     CNY = "¥",
+    EUR = "€",
+    CAD = "C$",
+    AUD = "A$",
+    USD = "$",
+    HKD = "HK$",
+    KRW = "₩",
+    TWD = "NT$",
+    EGP = "E£",
   }
 }

@@ -1,9 +1,9 @@
 -- Auto-generated currency exchange rates
--- Last updated: 2026-12-24T16:12:45.436857566Z
+-- Last updated: 2026-12-24T19:12:44.543018916Z
 
 PeaversCurrencyData = PeaversCurrencyData or {}
 PeaversCurrencyData.CurrencyRates = {
-  lastUpdated = "2026-12-24T16:12:45.436857566Z",
+  lastUpdated = "2026-12-24T19:12:44.543018916Z",
 
   rates = {
     CHF = {
@@ -22,34 +22,34 @@ PeaversCurrencyData.CurrencyRates = {
       NZD = 2.14808142,
     },
     HKD = {
-      CHF = 0.11026992,
+      CHF = 0.11047678,
       HKD = 1,
-      TWD = 4.2199316,
-      EUR = 0.11940738,
-      CAD = 0.18316149,
-      USD = 0.1276153,
-      CNY = 0.8528979,
-      EGP = 6.87710833,
-      AUD = 0.19562464,
-      KRW = 170.29134409,
-      JPY = 20.65366521,
-      GBP = 0.099910482,
-      NZD = 0.23686877,
+      TWD = 4.22674872,
+      EUR = 0.11944784,
+      CAD = 0.18325693,
+      USD = 0.1275992,
+      CNY = 0.85584356,
+      EGP = 6.8649192,
+      AUD = 0.19662427,
+      KRW = 170.84679482,
+      JPY = 20.63054854,
+      GBP = 0.099964253,
+      NZD = 0.23785919,
     },
     TWD = {
-      CHF = 0.026130737,
-      HKD = 0.23697067,
+      CHF = 0.026137532,
+      HKD = 0.23658847,
       TWD = 1,
-      EUR = 0.028296045,
-      CAD = 0.043403901,
-      USD = 0.030241083,
-      CNY = 0.20211178,
-      EGP = 1.62967294,
-      AUD = 0.046357301,
-      KRW = 40.35405319,
-      JPY = 4.8943128,
-      GBP = 0.023675854,
-      NZD = 0.056130951,
+      EUR = 0.028259981,
+      CAD = 0.043356476,
+      USD = 0.0301885,
+      CNY = 0.20248272,
+      EGP = 1.62416071,
+      AUD = 0.046519036,
+      KRW = 40.42038128,
+      JPY = 4.88094985,
+      GBP = 0.023650389,
+      NZD = 0.056274741,
     },
     EUR = {
       CHF = 0.92347666,
@@ -204,7 +204,6 @@ PeaversCurrencyData.CurrencyRates = {
   },
 
   symbols = {
-    EUR = "€",
     CAD = "C$",
     AUD = "A$",
     USD = "$",
@@ -217,5 +216,6 @@ PeaversCurrencyData.CurrencyRates = {
     JPY = "¥",
     NZD = "NZ$",
     CNY = "¥",
+    EUR = "€",
   }
 }
